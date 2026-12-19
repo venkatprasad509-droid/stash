@@ -1,0 +1,57 @@
+head :contains meta data
+
+list:ordered list,unordered list,description list
+
+heading:
+table
+
+
+block element,inline element
+
+block:the element which occupies 100% width eg:div,p,h1
+inline: the element which occupies only its own width <img>,<a>,<span>
+iframe:
+form
+
+
+semantic tags:<header>,<footer>,<aside>,<nav>,<section> the tags which has a meaning
+
+CSS:cascading style sheet 3
+it is used to apply styles for the webpage
+3ways of appying css in a html webpage1
+inline css
+internal css:styles applied on the html file
+external css
+
+selectors:
+1.id selectors2.class selectors
+3.element selectors
+4.grouping selectors5.universal selectors
+
+id selector:
+used to apply unique styling for an element
+it should be created with # followed by idname
+id seclector cannot be duplicated
+class selector:used to apply common styling to group of elements
+
+it can be duplicated
+it should be created with . followed by classname
+
+*
+position:1.relative
+2.absolute
+3.static
+4.sticky
+5.fixed
+when an element is declared as relative it will be in its original document flow
+
+overflow:scroll,visible,auto,hidden
+
+1.descendant selector
+2.child selector
+3.adjacent sibling selector
+4.general sibling selector
+z-index
+
+pseudoclasses:used t apply styles based on specific state of an element
+1.hover,active,checked,not
